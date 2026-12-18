@@ -5,7 +5,7 @@ Predicting Formula 1 race outcomes from pre-race information
 **Data Bootcamp (ECON-UB 232), Fall 2026**  
 NYU Stern School of Business
 
-**Team:** Myra Rafiq, Saudha Shaheen, Muhammad Abdullah
+**Authors:** Myra Rafiq, Saudha Shaheen, Muhammad Abdullah
 
 ## Project Overview
 
@@ -13,7 +13,7 @@ Starting grid position is already a strong predictor of where a Formula 1 driver
 
 Across 50 held-out races from November 2023 through December 2025, no machine learning model achieves a lower mean absolute error (MAE) than the starting grid (3.13 positions).
 
-Random Forest is the strongest machine learning model: it achieves a lower RMSE, explains a greater share of variation in finishing order (R² of 0.50 versus 0.38), and identifies the winner (60% versus 58%) and podium finishers (72.00% versus 70.67%) slightly more accurately. These race-level improvements are small and do not establish a stable advantage.
+Random Forest is the strongest machine learning model. It achieves a lower RMSE, explains a greater share of variation in finishing order (R² of 0.50 versus 0.38), and identifies the winner (60% versus 58%) and podium finishers (72.00% versus 70.67%) slightly more accurately. These race-level improvements are small and do not establish a stable advantage.
 
 ## Repository Structure
 
@@ -34,7 +34,7 @@ Historical performance features use earlier races only, excluding the race being
 
 ## Data
 
-Race results, qualifying, drivers, constructors, races, and circuits come from [TracingInsights RaceData](https://huggingface.co/datasets/tracinginsights/RaceData), loaded from the project's [GitHub CSV files](https://github.com/TracingInsights/RaceData).
+Race results, qualifying, drivers, constructors, races, and circuits come from [TracingInsights RaceData](https://huggingface.co/datasets/tracinginsights/RaceData), loaded from the project's [GitHub repository](https://github.com/TracingInsights/RaceData).
 
 Weather comes from [Formula 1 Weather Info (1950–2024)](https://www.kaggle.com/datasets/mariyakostyrya/formula-1-weather-info-1950-2024).
 
@@ -128,7 +128,7 @@ The two Random Forest models share identical chronological splits and hyperparam
 | Random Forest without weather |     3.0852 |     3.9315 |     0.5324 |
 | Random Forest with weather    |     3.0801 | **3.9046** | **0.5388** |
 
-Adding weather reduces Random Forest test MAE by only 0.16%. The starting grid remains the strongest baseline on MAE.
+Adding weather reduces Random Forest test MAE by only 0.16%. The starting grid retains the lowest MAE.
 
 These results should not be directly compared with the main experiment's test metrics because the test periods differ.
 
